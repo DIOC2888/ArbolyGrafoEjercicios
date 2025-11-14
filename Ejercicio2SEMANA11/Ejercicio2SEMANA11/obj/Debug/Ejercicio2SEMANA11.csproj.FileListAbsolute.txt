@@ -1,0 +1,7 @@
+C:\Users\denis\source\repos\Ejercicio2SEMANA11\Ejercicio2SEMANA11\bin\Debug\Ejercicio2SEMANA11.exe.config
+C:\Users\denis\source\repos\Ejercicio2SEMANA11\Ejercicio2SEMANA11\bin\Debug\Ejercicio2SEMANA11.exe
+C:\Users\denis\source\repos\Ejercicio2SEMANA11\Ejercicio2SEMANA11\bin\Debug\Ejercicio2SEMANA11.pdb
+C:\Users\denis\source\repos\Ejercicio2SEMANA11\Ejercicio2SEMANA11\obj\Debug\Ejercicio2SEMANA11.csproj.AssemblyReference.cache
+C:\Users\denis\source\repos\Ejercicio2SEMANA11\Ejercicio2SEMANA11\obj\Debug\Ejercicio2SEMANA11.csproj.CoreCompileInputs.cache
+C:\Users\denis\source\repos\Ejercicio2SEMANA11\Ejercicio2SEMANA11\obj\Debug\Ejercicio2SEMANA11.exe
+C:\Users\denis\source\repos\Ejercicio2SEMANA11\Ejercicio2SEMANA11\obj\Debug\Ejercicio2SEMANA11.pdb

@@ -1,0 +1,8 @@
+C:\Users\denis\source\repos\ArbolBinario11NOV\ArbolBinario11NOV\obj\Debug\ArbolBinario11NOV.csproj.AssemblyReference.cache
+C:\Users\denis\source\repos\ArbolBinario11NOV\ArbolBinario11NOV\obj\Debug\ArbolBinario11NOV.csproj.CoreCompileInputs.cache
+C:\Users\denis\source\repos\ArbolBinario11NOV\ArbolBinario11NOV\bin\Debug\ArbolBinario11NOV.exe.config
+C:\Users\denis\source\repos\ArbolBinario11NOV\ArbolBinario11NOV\bin\Debug\ArbolBinario11NOV.exe
+C:\Users\denis\source\repos\ArbolBinario11NOV\ArbolBinario11NOV\bin\Debug\ArbolBinario11NOV.pdb
+C:\Users\denis\source\repos\ArbolBinario11NOV\ArbolBinario11NOV\obj\Debug\ArbolBinario11NOV.exe
+C:\Users\denis\source\repos\ArbolBinario11NOV\ArbolBinario11NOV\obj\Debug\ArbolBinario11NOV.pdb
+C:\Users\denis\source\repos\ArbolBinario11NOV\ArbolBinario11NOV\obj\Debug\ArbolBinario11NOV.exe.config
